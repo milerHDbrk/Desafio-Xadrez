@@ -1,0 +1,15 @@
+# Desafio de Movimentação de peças de Xadrez
+
+## Descrição
+    Esse projeto em C busca implementar um sistema que simule o movimento de peças específicas de Xadrez utilizando estruturas de repetição como for, while e do-while. 
+
+### Funcionalidades principais
+    # movimentação por meio de estruturas de repetição.
+    # interface simples via terminal para interação com usuário.
+
+### Tipos de peças
+    # Torre
+    # Bispo
+    # Rainha
+    # cavalo
+
